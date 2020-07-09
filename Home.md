@@ -1,9 +1,9 @@
 欢迎来到UniversalFrame wiki！
 
-1.Web
-2.Sockets
-3.Sql
-4.Utils
+1. Web
+2. Sockets
+3. Sql
+4. Utils
 
 目前大致分为以上4类，均可用。
 
